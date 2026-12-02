@@ -1,0 +1,86 @@
+[
+  {
+    "id": "jbhifi-ps5-pro",
+    "retailer": "JB Hi-Fi",
+    "name": "PS5 Pro Console",
+    "url": "https://www.jbhifi.com.au/products/ps5-playstation-5-pro-console"
+  },
+  {
+    "enabled": false,
+    "id": "bigw-ps5-pro",
+    "retailer": "Big W",
+    "name": "PS5 Pro Console",
+    "url": "https://www.bigw.com.au/product/playstation-5-pro-console/p/104141"
+  },
+  {
+    "enabled": false,
+    "id": "bigw-ps5-pro-bundle",
+    "retailer": "Big W",
+    "name": "PS5 Pro Bundle (DualSense + Disc Drive)",
+    "url": "https://www.bigw.com.au/product/playstation-5-pro-bundle/p/6100445"
+  },
+  {
+    "id": "ebgames-ps5-pro",
+    "retailer": "EB Games",
+    "name": "PS5 Pro Console",
+    "url": "https://www.ebgames.com.au/product/ps5/313202-playstation-5-pro-console"
+  },
+  {
+    "id": "ebgames-ps5-pro-bundle",
+    "retailer": "EB Games",
+    "name": "PS5 Pro + 2nd DualSense + EB Protect Bundle",
+    "url": "https://www.ebgames.com.au/product/ps5/814148-ps5-pro-console-2nd-dualsense-2-years-eb-protect-bundle"
+  },
+  {
+    "id": "ebgames-ps5-pro-refurb",
+    "retailer": "EB Games",
+    "name": "PS5 Pro Disc Console (Refurbished)",
+    "url": "https://www.ebgames.com.au/product/ps5/325648-playstation-5-pro-disc-console-refurbished-by-eb-games-preowned"
+  },
+  {
+    "id": "amazon-ps5-pro",
+    "retailer": "Amazon AU",
+    "name": "PS5 Pro Console",
+    "url": "https://www.amazon.com.au/dp/B0DH4LCQV6",
+    "detect": "markers",
+    "in_stock_markers": [
+      "id=\"add-to-cart-button\""
+    ],
+    "out_of_stock_markers": [
+      "id=\"outOfStock\""
+    ]
+  },
+  {
+    "id": "amazon-ps5-pro-dualsense",
+    "retailer": "Amazon AU",
+    "name": "PS5 Pro + Black DualSense",
+    "url": "https://www.amazon.com.au/dp/B0DH7ZTQJX",
+    "detect": "markers",
+    "in_stock_markers": [
+      "id=\"add-to-cart-button\""
+    ],
+    "out_of_stock_markers": [
+      "id=\"outOfStock\""
+    ]
+  },
+  {
+    "id": "target-ps5-pro",
+    "retailer": "Target",
+    "name": "PS5 Pro Console",
+    "url": "https://www.target.com.au/p/playstation-5-pro-console/71080888"
+  },
+  {
+    "enabled": false,
+    "id": "harveynorman-ps5-pro",
+    "retailer": "Harvey Norman",
+    "name": "PS5 Pro Console",
+    "url": "https://www.harveynorman.com.au/ps5-playstation-5-pro-console.html"
+  },
+  {
+    "enabled": false,
+    "id": "harveynorman-ps5-pro-gta6",
+    "retailer": "Harvey Norman",
+    "name": "PS5 Pro + GTA VI Bundle",
+    "url": "https://www.harveynorman.com.au/playstation-5-pro-console-grand-theft-auto-vi-bundle.html"
+  }
+]
