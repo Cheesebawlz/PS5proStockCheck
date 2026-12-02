@@ -182,6 +182,10 @@ def main():
         print("Test notification sent.")
         return
 
+    # Without a topic, alerts would be swallowed while state still records the restock.
+    if not args.dry_run and not os.environ.get("NTFY_TOPIC"):
+        sys.exit("NTFY_TOPIC is not set; refusing to run (use --dry-run to test without notifying).")
+
     products = [p for p in load_json(PRODUCTS_FILE, []) if p.get("enabled", True)]
     state = load_json(STATE_FILE, {})
     send = (lambda *a: print(f"  [dry-run notify] {a[0]}: {a[1]}")) if args.dry_run else notify
