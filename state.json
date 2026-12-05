@@ -1,24 +1,24 @@
 {
   "amazon-ps5-pro": {
-    "consecutive_failures": 4
+    "consecutive_failures": 5
   },
   "amazon-ps5-pro-dualsense": {
-    "consecutive_failures": 4
+    "consecutive_failures": 5
   },
   "ebgames-ps5-pro": {
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "failure_alerted": false,
     "last_change": "2026-12-02T14:00:42+00:00",
     "status": "OUT_OF_STOCK"
   },
   "ebgames-ps5-pro-bundle": {
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "failure_alerted": false,
     "last_change": "2026-12-02T14:00:47+00:00",
     "status": "OUT_OF_STOCK"
   },
   "ebgames-ps5-pro-refurb": {
-    "consecutive_failures": 4
+    "consecutive_failures": 5
   },
   "jbhifi-ps5-pro": {
     "consecutive_failures": 0,
