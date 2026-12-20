@@ -12,19 +12,19 @@
     "status": "OUT_OF_STOCK"
   },
   "ebgames-ps5-pro": {
-    "consecutive_failures": 45,
+    "consecutive_failures": 46,
     "failure_alerted": true,
     "last_change": "2026-12-02T14:00:42+00:00",
     "status": "OUT_OF_STOCK"
   },
   "ebgames-ps5-pro-bundle": {
-    "consecutive_failures": 45,
+    "consecutive_failures": 46,
     "failure_alerted": true,
     "last_change": "2026-12-02T14:00:47+00:00",
     "status": "OUT_OF_STOCK"
   },
   "ebgames-ps5-pro-refurb": {
-    "consecutive_failures": 46,
+    "consecutive_failures": 47,
     "failure_alerted": true
   },
   "jbhifi-ps5-pro": {
